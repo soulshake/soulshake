@@ -39,11 +39,10 @@ curl cv.soulshake.net
 <!--START_SECTION:waka-->
 
 ```txt
-Text         50 mins               █████████▓░░░░░░░░░░░░░░░   38.81 %
-dosini       33 mins               ██████▓░░░░░░░░░░░░░░░░░░   26.12 %
-swayconfig   33 mins               ██████▒░░░░░░░░░░░░░░░░░░   25.88 %
-jsonc        4 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 %
-desktop      3 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.38 %
+Text         1 hr 47 mins          ███████████████████████▒░   93.79 %
+swayconfig   4 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 %
+systemd      1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.40 %
+Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 %
 ```
 
 <!--END_SECTION:waka-->
