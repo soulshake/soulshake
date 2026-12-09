@@ -39,11 +39,11 @@ curl cv.soulshake.net
 <!--START_SECTION:waka-->
 
 ```txt
-Text         2 hrs 32 mins         ██████████████░░░░░░░░░░░   56.42 %
-Python       46 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.09 %
-Markdown     32 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.96 %
-JavaScript   14 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.33 %
-swayconfig   14 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.22 %
+Text         3 hrs 3 mins          ███████████████▒░░░░░░░░░   60.96 %
+Python       46 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.38 %
+Markdown     31 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.58 %
+JavaScript   14 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.79 %
+swayconfig   14 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.70 %
 ```
 
 <!--END_SECTION:waka-->
