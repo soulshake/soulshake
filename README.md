@@ -39,7 +39,8 @@ curl cv.soulshake.net
 <!--START_SECTION:waka-->
 
 ```txt
-Text   30 mins               █████████████████████████   100.00 %
+Text    23 mins               █████████████████████▓░░░   86.24 %
+Other   3 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   13.76 %
 ```
 
 <!--END_SECTION:waka-->
