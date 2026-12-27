@@ -39,9 +39,8 @@ curl cv.soulshake.net
 <!--START_SECTION:waka-->
 
 ```txt
-Text     25 mins               ███████████████████▓░░░░░   78.69 %
-YAML     4 mins                ████░░░░░░░░░░░░░░░░░░░░░   15.58 %
-Python   1 min                 █▒░░░░░░░░░░░░░░░░░░░░░░░   05.73 %
+YAML     4 mins                ██████████████████▒░░░░░░   73.11 %
+Python   1 min                 ██████▓░░░░░░░░░░░░░░░░░░   26.89 %
 ```
 
 <!--END_SECTION:waka-->
